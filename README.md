@@ -61,6 +61,17 @@ dataset. The third is about how the choice of metric decides what gets shipped.
 
 ---
 
+## Power BI dashboard
+
+The comparison on one page, built from [`powerbi/prepare.py`](powerbi/prepare.py), which reads the
+committed `analysis/` exports, so every figure matches the tables above: at a capacity of 200 the model
+catches 94.0 returning patients against 88.9 for sorting by prior admissions (lift 1.06x, 95% CI 0.92
+to 1.23), the two track each other at every capacity up to 1,000, adding diagnosis raises AUC and
+reaches ten fewer patients, and benchmarking against age turns the same model into a 3.33x headline.
+Open [`powerbi/Triage Dashboard.pbix`](powerbi/) in the free Power BI Desktop to explore it.
+
+![Triage dashboard](powerbi/triage-dashboard.png)
+
 ## Why the question is shaped this way
 
 Roughly one in nine patients discharged after a diabetes-related stay returns
